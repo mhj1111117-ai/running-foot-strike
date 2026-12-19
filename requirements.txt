@@ -1,0 +1,12 @@
+# Python 3.10
+# pip install -r requirements.txt
+# torch는 GPU 버전 쓰려면: pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+matplotlib==3.9.4
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+protobuf==4.25.3
+torch==2.6.0
+viser==1.1.1

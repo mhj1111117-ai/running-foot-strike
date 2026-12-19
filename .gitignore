@@ -1,0 +1,17 @@
+# 원본 영상은 개인정보(얼굴) 때문에 올리지 않음
+data/videos/
+data/videos_test/
+data/videos_view/
+*.mp4
+*.mov
+
+# 스크립트로 다시 만들 수 있는 중간 결과
+data/processed/
+data/processed_test/
+data/processed_view/
+data/dataset/
+data/output/
+
+__pycache__/
+.vscode/
+.env
